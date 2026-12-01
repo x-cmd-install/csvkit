@@ -1,4 +1,20 @@
-- repo: raspbian_testing
+- repo: parrot
+  subrepo: parrot/main
+  srcname: csvkit
+  binnames:
+    - csvkit
+    - csvkit-doc
+    - python3-csvkit
+  visiblename: csvkit
+  version: 2.0.1
+  origversion: 2.0.1-3
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - ghisvail@gmail.com
+  categories:
+    - misc
+- repo: kali_rolling
   subrepo: main
   srcname: csvkit
   binnames:
@@ -205,21 +221,6 @@
     - tmancill@debian.org
   categories:
     - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: python-csvkit
-  binnames:
-    - python3-csvkit
-    - python-csvkit-doc
-  visiblename: python-csvkit
-  version: 1.1.1
-  origversion: 1.1.1-3.fc39
-  status: outdated
-  summary: Suite of utilities for converting to and working with CSV
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: python-csvkit
@@ -250,6 +251,18 @@
     - MIT
   categories:
     - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: python-csvkit
+  visiblename: python-csvkit
+  version: 1.0.5
+  origversion: 1.0.5-bp155.2.9
+  status: outdated
+  summary: A library of utilities for working with CSV
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages/Python
 - repo: fedora_42
   subrepo: release
   srcname: python-csvkit
@@ -321,22 +334,6 @@
   origversion: null
   status: newest
   summary: Suite of command-line tools for converting to and working with CSV
-- repo: kali_rolling
-  subrepo: main
-  srcname: csvkit
-  binnames:
-    - csvkit
-    - csvkit-doc
-    - python3-csvkit
-  visiblename: csvkit
-  version: 2.2.0
-  origversion: 2.2.0-2
-  status: newest
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - tmancill@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: dev-python/csvkit
   visiblename: dev-python/csvkit
@@ -395,6 +392,20 @@
     - python
 - repo: macports
   srcname: python/py-csvkit
+  binname: py312-csvkit
+  visiblename: py312-csvkit
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: A suite of utilities for converting to and working with CSV, the king of tabular file formats
+  maintainers:
+    - esafak@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-csvkit
   binname: py311-csvkit
   visiblename: py311-csvkit
   version: 2.1.0
@@ -411,20 +422,6 @@
   srcname: python/py-csvkit
   binname: py313-csvkit
   visiblename: py313-csvkit
-  version: 2.1.0
-  origversion: null
-  status: outdated
-  summary: A suite of utilities for converting to and working with CSV, the king of tabular file formats
-  maintainers:
-    - esafak@github
-  licenses:
-    - MIT
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-csvkit
-  binname: py312-csvkit
-  visiblename: py312-csvkit
   version: 2.1.0
   origversion: null
   status: outdated
@@ -546,18 +543,6 @@
     - MIT
   categories:
     - Development/Languages/Python
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: python-csvkit
-  visiblename: python-csvkit
-  version: 1.0.5
-  origversion: 1.0.5-bp155.2.9
-  status: outdated
-  summary: A library of utilities for working with CSV
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages/Python
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: python-csvkit
@@ -618,22 +603,6 @@
   visiblename: csvkit
   version: 1.0.5
   origversion: 1.0.5-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - ghisvail@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: csvkit
-  binnames:
-    - csvkit
-    - csvkit-doc
-    - python3-csvkit
-  visiblename: csvkit
-  version: 2.0.1
-  origversion: 2.0.1-3
   status: outdated
   maintainers:
     - debian-science-maintainers@lists.alioth.debian.org
@@ -764,6 +733,22 @@
   maintainers:
     - debian-science-maintainers@lists.alioth.debian.org
     - ghisvail@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: csvkit
+  binnames:
+    - csvkit
+    - csvkit-doc
+    - python3-csvkit
+  visiblename: csvkit
+  version: 2.2.0
+  origversion: 2.2.0-2
+  status: newest
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - tmancill@debian.org
   categories:
     - misc
 - repo: spack
