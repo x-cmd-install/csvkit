@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 37 · **Closed issues**: 918 · **Open issues**: 36 · **Commits**: 2120
+- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 38 · **Closed issues**: 918 · **Open issues**: 36 · **Commits**: 2120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 30 | 0 | 5 | 0 |
-| last60d | 2026-10-10 | 0 | 5 | 31 | 1 | 5 | 15 |
-| 90d | 2026-09-10 | 0 | 10 | 34 | 1 | 5 | 20 |
-| last180d | 2026-06-12 | 0 | 21 | 37 | 1 | 6 | 38 |
-| 360d | 2025-12-14 | 0 | 33 | 37 | 2 | 6 | 54 |
-| last720d | 2024-12-19 | 0 | 44 | 37 | 22 | 9 | 110 |
+| 30d | 2026-11-10 | 0 | 0 | 30 | 0 | 5 | 0 |
+| last60d | 2026-10-11 | 0 | 5 | 32 | 1 | 5 | 15 |
+| 90d | 2026-09-11 | 0 | 10 | 35 | 1 | 5 | 20 |
+| last180d | 2026-06-13 | 0 | 21 | 38 | 1 | 6 | 38 |
+| 360d | 2025-12-15 | 0 | 33 | 38 | 2 | 6 | 54 |
+| last720d | 2024-12-20 | 0 | 44 | 38 | 22 | 9 | 110 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:25:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:21:35Z._
