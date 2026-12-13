@@ -14,22 +14,6 @@
     - ghisvail@gmail.com
   categories:
     - misc
-- repo: kali_rolling
-  subrepo: main
-  srcname: csvkit
-  binnames:
-    - csvkit
-    - csvkit-doc
-    - python3-csvkit
-  visiblename: csvkit
-  version: 2.2.0
-  origversion: 2.2.0-2
-  status: newest
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - tmancill@debian.org
-  categories:
-    - misc
 - repo: alt_p11
   srcname: csvkit
   binnames:
@@ -251,18 +235,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: python-csvkit
-  visiblename: python-csvkit
-  version: 1.0.5
-  origversion: 1.0.5-bp155.2.9
-  status: outdated
-  summary: A library of utilities for working with CSV
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages/Python
 - repo: fedora_42
   subrepo: release
   srcname: python-csvkit
@@ -334,6 +306,22 @@
   origversion: null
   status: newest
   summary: Suite of command-line tools for converting to and working with CSV
+- repo: kali_rolling
+  subrepo: main
+  srcname: csvkit
+  binnames:
+    - csvkit
+    - csvkit-doc
+    - python3-csvkit
+  visiblename: csvkit
+  version: 2.2.0
+  origversion: 2.2.0-2
+  status: newest
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - tmancill@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-python/csvkit
   visiblename: dev-python/csvkit
@@ -392,8 +380,8 @@
     - python
 - repo: macports
   srcname: python/py-csvkit
-  binname: py312-csvkit
-  visiblename: py312-csvkit
+  binname: py311-csvkit
+  visiblename: py311-csvkit
   version: 2.1.0
   origversion: null
   status: outdated
@@ -406,8 +394,8 @@
     - python
 - repo: macports
   srcname: python/py-csvkit
-  binname: py311-csvkit
-  visiblename: py311-csvkit
+  binname: py312-csvkit
+  visiblename: py312-csvkit
   version: 2.1.0
   origversion: null
   status: outdated
@@ -520,6 +508,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: csvkit
+  visiblename: csvkit
+  version: 2.2.0
+  origversion: null
+  status: newest
+  summary: Suite of command-line tools for converting to and working with CSV
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: csvkit
   visiblename: csvkit
@@ -531,6 +530,18 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: python-csvkit
+  visiblename: python-csvkit
+  version: 1.0.5
+  origversion: 1.0.5-bp155.2.9
+  status: outdated
+  summary: A library of utilities for working with CSV
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages/Python
 - repo: opensuse_leap_15_5
   subrepo: updates/backports
   srcname: python-csvkit
@@ -582,17 +593,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: csvkit
-  binname: csvkit
-  visiblename: csvkit
-  version: 2.2.0
-  origversion: 2.2.0-2
-  status: newest
-  summary: A suite of utilities for converting to and working with CSV
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: csvkit
