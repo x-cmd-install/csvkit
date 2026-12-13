@@ -42,22 +42,38 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,419 · **Forks**: 739 · **Open issues**: 955 · **Contributors**: 113
+- **Stars**: 6,419 · **Forks**: 740 · **Open issues**: 956 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 38 · **Closed issues**: 918 · **Open issues**: 37 · **Commits**: 2120
+- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 40 · **Closed issues**: 918 · **Open issues**: 38 · **Commits**: 2120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 28 | 0 | 6 | 0 |
-| last60d | 2026-10-13 | 0 | 5 | 32 | 1 | 6 | 15 |
-| 90d | 2026-09-13 | 0 | 10 | 35 | 1 | 6 | 20 |
-| last180d | 2026-06-15 | 0 | 21 | 38 | 1 | 7 | 38 |
-| 360d | 2025-12-17 | 0 | 33 | 38 | 2 | 7 | 54 |
-| last720d | 2024-12-22 | 0 | 44 | 38 | 22 | 10 | 110 |
+| 30d | 2026-11-13 | 0 | 0 | 28 | 0 | 6 | 0 |
+| last60d | 2026-10-14 | 0 | 5 | 34 | 1 | 7 | 14 |
+| 90d | 2026-09-14 | 0 | 10 | 37 | 1 | 7 | 17 |
+| last180d | 2026-06-16 | 0 | 21 | 40 | 1 | 8 | 37 |
+| 360d | 2025-12-18 | 0 | 33 | 40 | 2 | 8 | 54 |
+| last720d | 2024-12-23 | 0 | 44 | 40 | 22 | 11 | 110 |
+
+## Distribution status
+
+Reported by **67** distros on [repology.org](https://repology.org/project/csvkit). **23** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.2.0` | ✅ latest |
+| Debian 14 | `2.2.0` | ✅ latest |
+| Debian 13 | `2.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.2.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.4.0` | ⚠️ outdated |
+| Arch | `2.2.0` | ✅ latest |
+| Homebrew | `2.2.0` | ✅ latest |
+| Nix unstable | `2.2.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +84,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:46:51Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:27:14Z._
