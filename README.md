@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,420 · **Forks**: 746 · **Open issues**: 958 · **Contributors**: 113
+- **Stars**: 6,421 · **Forks**: 746 · **Open issues**: 958 · **Contributors**: 113
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 32 | 0 | 8 | 0 |
-| last60d | 2026-10-16 | 0 | 4 | 40 | 1 | 9 | 14 |
-| 90d | 2026-09-16 | 0 | 8 | 42 | 1 | 9 | 17 |
-| last180d | 2026-06-18 | 0 | 20 | 46 | 1 | 10 | 37 |
-| 360d | 2025-12-20 | 0 | 33 | 46 | 2 | 10 | 54 |
-| last720d | 2024-12-25 | 0 | 44 | 46 | 22 | 13 | 110 |
+| 30d | 2026-11-16 | 0 | 0 | 32 | 0 | 8 | 0 |
+| last60d | 2026-10-17 | 0 | 4 | 40 | 1 | 9 | 14 |
+| 90d | 2026-09-17 | 0 | 7 | 42 | 1 | 9 | 17 |
+| last180d | 2026-06-19 | 0 | 20 | 46 | 1 | 10 | 37 |
+| 360d | 2025-12-21 | 0 | 33 | 46 | 2 | 10 | 54 |
+| last720d | 2024-12-26 | 0 | 44 | 46 | 22 | 13 | 110 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:45:32Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:56:49Z._
