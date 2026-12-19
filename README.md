@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,422 · **Forks**: 746 · **Open issues**: 958 · **Contributors**: 113
+- **Stars**: 6,422 · **Forks**: 745 · **Open issues**: 958 · **Contributors**: 113
 
 ## Totals (cumulative)
 
@@ -52,12 +52,28 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 33 | 0 | 7 | 0 |
-| last60d | 2026-10-19 | 0 | 4 | 42 | 1 | 9 | 14 |
-| 90d | 2026-09-19 | 0 | 7 | 44 | 1 | 9 | 17 |
-| last180d | 2026-06-21 | 0 | 20 | 48 | 1 | 10 | 37 |
-| 360d | 2025-12-23 | 0 | 33 | 48 | 2 | 10 | 54 |
-| last720d | 2024-12-28 | 0 | 44 | 48 | 22 | 13 | 110 |
+| 30d | 2026-11-19 | 0 | 0 | 32 | 0 | 7 | 0 |
+| last60d | 2026-10-20 | 0 | 4 | 42 | 1 | 9 | 14 |
+| 90d | 2026-09-20 | 0 | 7 | 44 | 1 | 9 | 17 |
+| last180d | 2026-06-22 | 0 | 20 | 48 | 1 | 10 | 37 |
+| 360d | 2025-12-24 | 0 | 33 | 48 | 2 | 10 | 54 |
+| last720d | 2024-12-29 | 0 | 44 | 48 | 22 | 13 | 110 |
+
+## Distribution status
+
+Reported by **67** distros on [repology.org](https://repology.org/project/csvkit). **23** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.2.0` | ✅ latest |
+| Debian 14 | `2.2.0` | ✅ latest |
+| Debian 13 | `2.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.2.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.4.0` | ⚠️ outdated |
+| Arch | `2.2.0` | ✅ latest |
+| Homebrew | `2.2.0` | ✅ latest |
+| Nix unstable | `2.2.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +84,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:11:46Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:02:53Z._
