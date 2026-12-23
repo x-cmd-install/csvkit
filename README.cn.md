@@ -32,7 +32,7 @@ x install csvkit
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -42,38 +42,22 @@ x install csvkit
 
 ## 流行度
 
-- **Star**: 6,423 · **Fork**: 745 · **开放 issue**: 958 · **贡献者**: 113
+- **Star**: 6,424 · **Fork**: 745 · **开放 issue**: 958 · **贡献者**: 113
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 288 · **开放 PR**: 49 · **已关闭 issue**: 918 · **开放 issue**: 40 · **提交数**: 2120
+- **发布数**: 0 · **已合并 PR**: 288 · **开放 PR**: 50 · **已关闭 issue**: 918 · **开放 issue**: 40 · **提交数**: 2120
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 30 | 0 | 6 | 0 |
-| last60d | 2026-10-23 | 0 | 4 | 43 | 1 | 9 | 11 |
-| 90d | 2026-09-23 | 0 | 6 | 45 | 1 | 9 | 16 |
-| last180d | 2026-06-25 | 0 | 20 | 49 | 1 | 10 | 37 |
-| 360d | 2025-12-27 | 0 | 33 | 49 | 2 | 10 | 54 |
-| last720d | 2025-01-01 | 0 | 44 | 49 | 22 | 13 | 110 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/csvkit) 上共有 **67** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**43** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.2.0` | ✅ latest |
-| Debian 14 | `2.2.0` | ✅ latest |
-| Debian 13 | `2.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.2.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.0` | ⚠️ outdated |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Nix unstable | `2.2.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 29 | 0 | 6 | 0 |
+| last60d | 2026-10-24 | 0 | 4 | 44 | 1 | 9 | 11 |
+| 90d | 2026-09-24 | 0 | 6 | 46 | 1 | 9 | 16 |
+| last180d | 2026-06-26 | 0 | 20 | 50 | 1 | 10 | 37 |
+| 360d | 2025-12-28 | 0 | 33 | 50 | 2 | 10 | 54 |
+| last720d | 2025-01-02 | 0 | 44 | 50 | 22 | 13 | 110 |
 
 ## 改进这些数据
 
@@ -84,4 +68,4 @@ csvkit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:51:59Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:58:30Z._

@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -42,38 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,423 · **Forks**: 745 · **Open issues**: 958 · **Contributors**: 113
+- **Stars**: 6,424 · **Forks**: 745 · **Open issues**: 958 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 49 · **Closed issues**: 918 · **Open issues**: 40 · **Commits**: 2120
+- **Releases**: 0 · **Merged PRs**: 288 · **Open PRs**: 50 · **Closed issues**: 918 · **Open issues**: 40 · **Commits**: 2120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 30 | 0 | 6 | 0 |
-| last60d | 2026-10-23 | 0 | 4 | 43 | 1 | 9 | 11 |
-| 90d | 2026-09-23 | 0 | 6 | 45 | 1 | 9 | 16 |
-| last180d | 2026-06-25 | 0 | 20 | 49 | 1 | 10 | 37 |
-| 360d | 2025-12-27 | 0 | 33 | 49 | 2 | 10 | 54 |
-| last720d | 2025-01-01 | 0 | 44 | 49 | 22 | 13 | 110 |
-
-## Distribution status
-
-Reported by **67** distros on [repology.org](https://repology.org/project/csvkit). **23** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.2.0` | ✅ latest |
-| Debian 14 | `2.2.0` | ✅ latest |
-| Debian 13 | `2.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.2.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.0` | ⚠️ outdated |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Nix unstable | `2.2.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 29 | 0 | 6 | 0 |
+| last60d | 2026-10-24 | 0 | 4 | 44 | 1 | 9 | 11 |
+| 90d | 2026-09-24 | 0 | 6 | 46 | 1 | 9 | 16 |
+| last180d | 2026-06-26 | 0 | 20 | 50 | 1 | 10 | 37 |
+| 360d | 2025-12-28 | 0 | 33 | 50 | 2 | 10 | 54 |
+| last720d | 2025-01-02 | 0 | 44 | 50 | 22 | 13 | 110 |
 
 ## Improve this data
 
@@ -84,4 +68,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:51:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:58:29Z._
