@@ -14,12 +14,12 @@ x install csvkit
 
 ## Code insight
 
-Total: **9,368** lines of code across **86** files in the top 5 languages.
+Total: **9,367** lines of code across **86** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 5,440 | 154 | 1,316 | 49 |
-| ReStructuredText | 2,587 | 0 | 964 | 31 |
+| ReStructuredText | 2,586 | 0 | 967 | 31 |
 | Perl | 1,000 | 0 | 0 | 1 |
 | Json | 125 | 0 | 1 | 4 |
 | Makefile | 105 | 4 | 21 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,430 · **Forks**: 757 · **Open issues**: 960 · **Contributors**: 119
+- **Stars**: 6,430 · **Forks**: 759 · **Open issues**: 960 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 295 · **Open PRs**: 53 · **Closed issues**: 921 · **Open issues**: 39 · **Commits**: 2144
+- **Releases**: 0 · **Merged PRs**: 295 · **Open PRs**: 55 · **Closed issues**: 921 · **Open issues**: 39 · **Commits**: 2145
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 34 | 0 | 6 | 4 |
-| last60d | 2026-11-02 | 0 | 7 | 50 | 2 | 10 | 24 |
-| 90d | 2026-10-03 | 0 | 12 | 51 | 2 | 10 | 28 |
-| last180d | 2026-07-05 | 0 | 25 | 53 | 2 | 10 | 44 |
-| 360d | 2026-01-06 | 0 | 40 | 53 | 4 | 10 | 69 |
-| last720d | 2025-01-11 | 0 | 51 | 53 | 25 | 12 | 134 |
+| 30d | 2026-12-03 | 0 | 1 | 34 | 0 | 6 | 5 |
+| last60d | 2026-11-03 | 0 | 7 | 52 | 2 | 10 | 25 |
+| 90d | 2026-10-04 | 0 | 11 | 53 | 2 | 10 | 29 |
+| last180d | 2026-07-06 | 0 | 25 | 55 | 2 | 10 | 45 |
+| 360d | 2026-01-07 | 0 | 40 | 55 | 4 | 10 | 70 |
+| last720d | 2025-01-12 | 0 | 51 | 55 | 24 | 12 | 135 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for csvkit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:34Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:08:19Z._
